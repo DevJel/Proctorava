@@ -18,6 +18,15 @@
 - Preserve assessment history when course or organization records change.
 - Keep answer keys and scoring rules out of public marketplace responses.
 
+## Guest practice mode
+
+- Guest practice is an explicitly selected, unproctored path for self-discovery and familiarisation only.
+- It must not request or require an account, email address, email verification, government ID, selfie, camera, microphone, screen sharing or Secure Exam extension.
+- Guest answers and results are scored and stored locally in the current browser. Do not submit guest attempts, identity data or telemetry to the live assessment API.
+- Mark guest attempts distinctly and exclude them from official certificate issuance and employer/organization assessment workflows.
+- Keep the proctored route unchanged for official assessments. Users must explicitly choose that route and provide the required identity/proctoring consent.
+- Clearly disclose that guest results are unofficial, device-local and not certificate-eligible before the user starts.
+
 ## Privacy and proctoring
 - Explain what identity, camera, microphone, screen and browser activity is collected before an assessment begins.
 - Obtain explicit consent before starting proctoring.

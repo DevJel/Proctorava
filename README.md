@@ -14,6 +14,10 @@ The frontend is hosted by Cloudflare Pages in the **Proctorava and HRIS app** Cl
 
 Cloudflare Pages hosts the static frontend. The authentication API source and D1 migration are merged. The production Worker, D1 database and SES delivery still require provisioning and end-to-end verification. Add the AWS SES API credentials to Cloudflare Worker secret storage; do not commit credentials. The current Worker uses the SES HTTPS API, not SMTP. Payments remain a separate integration.
 
+## Guest practice
+
+Learners can browse assessments without signing in and explicitly choose an unproctored guest practice session. Guest sessions do not require email verification or personal identity details; results remain in the current browser and are not official or certificate-eligible. Official organization/employer assessments continue to use the separate proctored workflow.
+
 ## Experience and access review
 
 - [Responsive, accessibility, PWA and authentication readiness review](docs/experience-access-review.md)
