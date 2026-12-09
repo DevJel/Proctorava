@@ -28,6 +28,15 @@
 - Platform administrators are controlled by the private `platform_admins` database table.
 - Never grant roles because a visitor selected a role on a login page.
 
+## 2A. Guest unproctored practice
+
+- Learners may browse assessments and explicitly choose **Continue as guest — unproctored practice**.
+- Guest mode requires no account, email address, email verification or sign-in.
+- Guest mode skips the Secure Exam extension, eligibility checks, biometric identity flow, camera/microphone permissions, screen sharing and proctoring monitor.
+- Guest attempts are scored and saved only in the current browser. They must bypass live attempt API submission even when the site itself is connected to the production API.
+- Guest results are clearly labelled as practice, are not official employer/organization submissions and cannot issue or contribute to a PROCTORAVA certificate.
+- Keep the normal proctored flow unchanged for official assessment sessions. Never allow a guest flag to grant access to organization courses, accounts, admin functions or protected APIs.
+
 ## 3. Authentication implementation and rules
 
 Read `docs/authentication-architecture.md` first.
